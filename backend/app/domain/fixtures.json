@@ -1,0 +1,1435 @@
+{
+  "enterprises": [
+    {
+      "name": "武汉珈智传感科技有限公司",
+      "creditCode": "91420100MA4J001A2B",
+      "legalPerson": "陈明",
+      "contact": "陈明",
+      "phone": "13800001001",
+      "industry": "智能传感与物联网",
+      "stage": "成长期",
+      "teamSize": 18,
+      "profileCompleteness": 92,
+      "growthScore": 86,
+      "ipCount": 12,
+      "serviceCount": 8,
+      "financingRound": "天使轮",
+      "annualRevenue": 6800000
+    },
+    {
+      "name": "珞创生物科技有限公司",
+      "creditCode": "91420100MA4J002C3D",
+      "legalPerson": "周雅",
+      "contact": "周雅",
+      "phone": "13800001002",
+      "industry": "生物制造",
+      "stage": "初创期",
+      "teamSize": 7,
+      "profileCompleteness": 84,
+      "growthScore": 74,
+      "ipCount": 5,
+      "serviceCount": 4,
+      "financingRound": "种子轮",
+      "annualRevenue": 1200000
+    },
+    {
+      "name": "星遥低空信息技术有限公司",
+      "creditCode": "91420100MA4J003E4F",
+      "legalPerson": "刘星",
+      "contact": "刘星",
+      "phone": "13800001003",
+      "industry": "低空经济",
+      "stage": "成熟期",
+      "teamSize": 36,
+      "profileCompleteness": 96,
+      "growthScore": 91,
+      "ipCount": 23,
+      "serviceCount": 11,
+      "financingRound": "A轮",
+      "annualRevenue": 22000000
+    },
+    {
+      "name": "一人智造设计工作室",
+      "creditCode": "92420100MA4J004G5H",
+      "legalPerson": "许舟",
+      "contact": "许舟",
+      "phone": "13800001004",
+      "industry": "工业设计与数字创意",
+      "stage": "萌芽期",
+      "teamSize": 1,
+      "profileCompleteness": 68,
+      "growthScore": 61,
+      "ipCount": 2,
+      "serviceCount": 2,
+      "financingRound": "未融资",
+      "annualRevenue": 180000
+    },
+    {
+      "name": "沐光智慧医疗科技有限公司",
+      "creditCode": "91420100MA4J005J7K",
+      "legalPerson": "沈沐",
+      "contact": "沈沐",
+      "phone": "13800001005",
+      "industry": "智慧医疗",
+      "stage": "初创期",
+      "teamSize": 9,
+      "profileCompleteness": 81,
+      "growthScore": 72,
+      "ipCount": 4,
+      "serviceCount": 3,
+      "financingRound": "种子轮",
+      "annualRevenue": 900000
+    },
+    {
+      "name": "元壤碳汇数字化有限公司",
+      "creditCode": "91420100MA4J006L8M",
+      "legalPerson": "唐原",
+      "contact": "唐原",
+      "phone": "13800001006",
+      "industry": "双碳与遥感",
+      "stage": "成长期",
+      "teamSize": 15,
+      "profileCompleteness": 89,
+      "growthScore": 82,
+      "ipCount": 8,
+      "serviceCount": 6,
+      "financingRound": "天使轮",
+      "annualRevenue": 4300000
+    }
+  ],
+  "entryApplications": [
+    {
+      "userId": 0,
+      "enterpriseName": "光禾新能源材料有限公司",
+      "creditCode": "91420100MA4J101A9X",
+      "legalPerson": "王禾",
+      "contact": "王禾",
+      "phone": "13800002001",
+      "industry": "新能源材料",
+      "teamSize": 12,
+      "spaceNeed": "80—120㎡独立办公室，靠近材料实验室",
+      "servicePackage": "初创加速包",
+      "status": "待初审"
+    },
+    {
+      "userId": 0,
+      "enterpriseName": "量子视界数字科技有限公司",
+      "creditCode": "91420100MA4J102B8Y",
+      "legalPerson": "赵青",
+      "contact": "赵青",
+      "phone": "13800002002",
+      "industry": "人工智能与视觉计算",
+      "teamSize": 5,
+      "spaceNeed": "共享工位6个，需路演厅使用权限",
+      "servicePackage": "基础孵化包",
+      "status": "待核查"
+    }
+  ],
+  "spaces": [
+    {
+      "building": "珈创一号楼",
+      "floor": "3F",
+      "room": "301",
+      "type": "独立办公室",
+      "area": 120,
+      "capacity": 18,
+      "rent": 7200,
+      "status": "已入驻",
+      "enterpriseId": 1,
+      "orientation": "南向"
+    },
+    {
+      "building": "珈创一号楼",
+      "floor": "3F",
+      "room": "302",
+      "type": "独立办公室",
+      "area": 95,
+      "capacity": 12,
+      "rent": 5700,
+      "status": "空闲",
+      "orientation": "东南向"
+    },
+    {
+      "building": "珈创一号楼",
+      "floor": "4F",
+      "room": "401",
+      "type": "独立办公室",
+      "area": 180,
+      "capacity": 30,
+      "rent": 10800,
+      "status": "已入驻",
+      "enterpriseId": 3,
+      "orientation": "南向"
+    },
+    {
+      "building": "珈创二号楼",
+      "floor": "2F",
+      "room": "A08",
+      "type": "共享工位",
+      "area": 48,
+      "capacity": 8,
+      "rent": 6400,
+      "status": "已入驻",
+      "enterpriseId": 2,
+      "orientation": "北向"
+    },
+    {
+      "building": "珈创二号楼",
+      "floor": "2F",
+      "room": "A12",
+      "type": "共享工位",
+      "area": 72,
+      "capacity": 12,
+      "rent": 9600,
+      "status": "空闲",
+      "orientation": "南向"
+    },
+    {
+      "building": "珈创二号楼",
+      "floor": "1F",
+      "room": "101",
+      "type": "会议室",
+      "area": 45,
+      "capacity": 16,
+      "rent": 120,
+      "status": "空闲",
+      "orientation": "东向"
+    },
+    {
+      "building": "珈创二号楼",
+      "floor": "1F",
+      "room": "102",
+      "type": "会议室",
+      "area": 70,
+      "capacity": 30,
+      "rent": 180,
+      "status": "空闲",
+      "orientation": "东向"
+    },
+    {
+      "building": "珈创三号楼",
+      "floor": "1F",
+      "room": "路演厅",
+      "type": "路演厅",
+      "area": 260,
+      "capacity": 120,
+      "rent": 800,
+      "status": "空闲",
+      "orientation": "南向"
+    },
+    {
+      "building": "珈创三号楼",
+      "floor": "2F",
+      "room": "201",
+      "type": "实验室",
+      "area": 160,
+      "capacity": 20,
+      "rent": 12000,
+      "status": "维护中",
+      "orientation": "北向"
+    },
+    {
+      "building": "珈创二号楼",
+      "floor": "2F",
+      "room": "A01",
+      "type": "共享工位",
+      "area": 6,
+      "capacity": 1,
+      "rent": 800,
+      "status": "已入驻",
+      "enterpriseId": 4,
+      "orientation": "南向"
+    },
+    {
+      "building": "珈创一号楼",
+      "floor": "5F",
+      "room": "501",
+      "type": "独立办公室",
+      "area": 80,
+      "capacity": 10,
+      "rent": 4800,
+      "status": "空闲",
+      "orientation": "西南向"
+    },
+    {
+      "building": "珈创二号楼",
+      "floor": "2F",
+      "room": "A18",
+      "type": "共享工位",
+      "area": 36,
+      "capacity": 6,
+      "rent": 4800,
+      "status": "空闲",
+      "orientation": "东向"
+    }
+  ],
+  "contracts": [
+    {
+      "enterpriseId": 1,
+      "spaceId": 1,
+      "title": "珈创一号楼301空间租赁合同",
+      "type": "空间租赁",
+      "amount": 86400,
+      "status": "履约中",
+      "endDate": "@day:280:9"
+    },
+    {
+      "enterpriseId": 2,
+      "spaceId": 4,
+      "title": "珈创二号楼A08空间租赁合同",
+      "type": "空间租赁",
+      "amount": 76800,
+      "status": "履约中",
+      "endDate": "@day:190:9"
+    }
+  ],
+  "serviceCatalog": [
+    {
+      "category": "财税代理",
+      "name": "初创企业财税合规月包",
+      "description": "代理记账、纳税申报、月度财税风险清单与专人答疑。",
+      "provider": "珞珈财税服务中心",
+      "price": 1200,
+      "duration": "按月交付",
+      "stages": "萌芽期,初创期,成长期"
+    },
+    {
+      "category": "法务合规",
+      "name": "股权与合同专项体检",
+      "description": "审查股权结构、核心合同与劳动用工，输出风险整改清单。",
+      "provider": "中伦文德园区工作站",
+      "price": 3800,
+      "duration": "7个工作日",
+      "stages": "初创期,成长期,成熟期"
+    },
+    {
+      "category": "政策申报",
+      "name": "高新技术企业培育辅导",
+      "description": "研发归集、知识产权规划、材料预审与申报节点陪跑。",
+      "provider": "珈创政策研究组",
+      "price": 6000,
+      "duration": "30个工作日",
+      "stages": "初创期,成长期"
+    },
+    {
+      "category": "创业辅导",
+      "name": "商业模式一对一诊断",
+      "description": "由产业导师围绕客户、产品、收入结构进行两轮深度诊断。",
+      "provider": "武汉大学创业导师团",
+      "price": 0,
+      "duration": "2周",
+      "stages": "全阶段"
+    },
+    {
+      "category": "融资对接",
+      "name": "科技融资路演加速营",
+      "description": "商业计划书打磨、数据室清单、模拟路演与投资机构对接。",
+      "provider": "长江科技金融服务中心",
+      "price": 8800,
+      "duration": "21天",
+      "stages": "成长期,成熟期"
+    },
+    {
+      "category": "技术合作",
+      "name": "企业技术需求精准匹配",
+      "description": "技术经理人完成需求拆解、高校成果检索、专家对接与洽谈组织。",
+      "provider": "园区技术转移中心",
+      "price": 3000,
+      "duration": "15个工作日",
+      "stages": "全阶段"
+    },
+    {
+      "category": "市场拓展",
+      "name": "产业链首购首用对接",
+      "description": "梳理目标客户画像，组织场景方验证与产业链供需对接。",
+      "provider": "珞珈产业协作联盟",
+      "price": 5000,
+      "duration": "20个工作日",
+      "stages": "成长期,成熟期"
+    },
+    {
+      "category": "知识产权",
+      "name": "专利导航与布局分析",
+      "description": "竞争专利检索、可专利性分析、布局路线与风险预警。",
+      "provider": "珞珈知识产权服务中心",
+      "price": 4500,
+      "duration": "10个工作日",
+      "stages": "全阶段"
+    },
+    {
+      "category": "检验检测",
+      "name": "产品中试检测与可靠性验证",
+      "description": "制定检测矩阵，完成环境、寿命与可靠性验证，输出可溯源检测报告。",
+      "provider": "长江科技金融服务中心",
+      "price": 7200,
+      "duration": "12个工作日",
+      "stages": "初创期,成长期,成熟期"
+    },
+    {
+      "category": "数字服务",
+      "name": "数据合规与安全风险评估",
+      "description": "梳理数据资产、授权链路和安全边界，输出分级分类及整改台账。",
+      "provider": "珞珈数字合规服务中心",
+      "price": 6800,
+      "duration": "10个工作日",
+      "stages": "全阶段"
+    },
+    {
+      "category": "工业设计",
+      "name": "样机结构优化与量产设计",
+      "description": "面向中试样机开展结构、材料与可制造性优化，输出工程图和BOM。",
+      "provider": "长江科技金融服务中心",
+      "price": 9600,
+      "duration": "18个工作日",
+      "stages": "萌芽期,初创期,成长期"
+    },
+    {
+      "category": "科技金融",
+      "name": "知识产权质押融资辅导",
+      "description": "评估专利资产与融资适配性，准备评估、银行和担保机构对接材料。",
+      "provider": "长江科技金融服务中心",
+      "price": 5000,
+      "duration": "15个工作日",
+      "stages": "初创期,成长期,成熟期"
+    }
+  ],
+  "serviceOrders": [
+    {
+      "enterpriseId": 1,
+      "serviceId": 5,
+      "providerName": "长江科技金融服务中心",
+      "requirement": "计划融资1500万元，希望对接智能传感器产业资本。",
+      "status": "待验收",
+      "progress": 100,
+      "amount": 8800
+    },
+    {
+      "enterpriseId": 2,
+      "serviceId": 8,
+      "providerName": "珞珈知识产权服务中心",
+      "requirement": "围绕合成生物制造工艺进行专利布局和侵权风险排查。",
+      "status": "服务中",
+      "progress": 60,
+      "amount": 4500
+    },
+    {
+      "enterpriseId": 3,
+      "serviceId": 7,
+      "providerName": "珞珈产业协作联盟",
+      "requirement": "寻求低空巡检场景方与整机厂合作。",
+      "status": "待接单",
+      "progress": 0,
+      "amount": 5000
+    },
+    {
+      "enterpriseId": 4,
+      "serviceId": 1,
+      "providerName": "珞珈财税服务中心",
+      "requirement": "一人公司月度记账及季度申报。",
+      "status": "已完成",
+      "progress": 100,
+      "amount": 1200
+    },
+    {
+      "enterpriseId": 1,
+      "serviceId": 9,
+      "providerName": "长江科技金融服务中心",
+      "providerUserId": null,
+      "requirement": "柔性传感阵列进入中试前，需要完成高低温循环与寿命验证。",
+      "status": "待确认",
+      "progress": 10,
+      "amount": 7200,
+      "quoteNote": "含2轮环境测试、1份可靠性报告和结果解读会。",
+      "deliveryDays": 12,
+      "expectedDeliveryAt": "@day:12:9",
+      "quotedAt": "@day:-1:9"
+    },
+    {
+      "enterpriseId": 1,
+      "serviceId": 11,
+      "providerName": "长江科技金融服务中心",
+      "providerUserId": null,
+      "requirement": "希望优化手持传感终端外壳结构并降低小批量生产成本。",
+      "status": "整改中",
+      "progress": 80,
+      "amount": 9600,
+      "quoteNote": "含结构优化、工程图、BOM和一次打样评审。",
+      "deliveryDays": 18,
+      "expectedDeliveryAt": "@day:4:9",
+      "deliveryNote": "已提交结构工程图与BOM，等待企业验收。",
+      "revisionNote": "请补充接口防水等级验证和装配公差说明。",
+      "quotedAt": "@day:-12:9",
+      "confirmedAt": "@day:-11:9"
+    },
+    {
+      "enterpriseId": 1,
+      "serviceId": 5,
+      "providerName": "长江科技金融服务中心",
+      "providerUserId": null,
+      "requirement": "补充产业投资方关注的量产一致性与单位经济模型材料。",
+      "status": "待派单",
+      "progress": 0,
+      "amount": 8800
+    },
+    {
+      "enterpriseId": 2,
+      "serviceId": 12,
+      "providerName": "长江科技金融服务中心",
+      "providerUserId": null,
+      "requirement": "以两项生物制造核心专利申请质押融资，期望额度300万元。",
+      "status": "待报价",
+      "progress": 5,
+      "amount": 5000
+    },
+    {
+      "enterpriseId": 3,
+      "serviceId": 9,
+      "providerName": "长江科技金融服务中心",
+      "providerUserId": null,
+      "requirement": "无人机视觉模组需要进行振动、电磁兼容和高低温测试。",
+      "status": "服务中",
+      "progress": 60,
+      "amount": 7600,
+      "quoteNote": "含三类可靠性测试及问题复测。",
+      "deliveryDays": 15,
+      "expectedDeliveryAt": "@day:6:9",
+      "quotedAt": "@day:-10:9",
+      "confirmedAt": "@day:-9:9",
+      "deliveryNote": "振动测试完成，电磁兼容整改后复测中。"
+    },
+    {
+      "enterpriseId": 4,
+      "serviceId": 12,
+      "providerName": "长江科技金融服务中心",
+      "providerUserId": null,
+      "requirement": "以外观专利和软件著作权评估首笔信用融资可行性。",
+      "status": "已完成",
+      "progress": 100,
+      "amount": 5000,
+      "quoteNote": "含资产评估协调与两家银行对接。",
+      "deliveryDays": 15,
+      "quotedAt": "@day:-35:9",
+      "confirmedAt": "@day:-34:9",
+      "deliveryNote": "已形成融资可行性报告和银行反馈清单。"
+    },
+    {
+      "enterpriseId": 5,
+      "serviceId": 2,
+      "providerName": "中伦文德园区工作站",
+      "requirement": "审查医疗数据合作协议和联合开发知识产权条款。",
+      "status": "待派单",
+      "progress": 0,
+      "amount": 3800
+    },
+    {
+      "enterpriseId": 6,
+      "serviceId": 10,
+      "providerName": "珞珈数字合规服务中心",
+      "requirement": "梳理园区碳排数据采集、授权和跨主体共享合规风险。",
+      "status": "待报价",
+      "progress": 5,
+      "amount": 6800
+    }
+  ],
+  "policies": [
+    {
+      "title": "武汉市科技型中小企业研发费用补贴",
+      "level": "市级",
+      "category": "研发补助",
+      "deadline": "@day:24:9",
+      "maxAmount": 300000,
+      "summary": "支持科技型中小企业持续开展研发活动，按研发投入给予分档补助。",
+      "conditions": "完成科技型中小企业评价入库；研发费用辅助账完整；无严重失信记录。",
+      "industries": "全行业"
+    },
+    {
+      "title": "湖北省高新技术企业认定奖励",
+      "level": "省级",
+      "category": "资质奖励",
+      "deadline": "@day:45:9",
+      "maxAmount": 200000,
+      "summary": "对首次认定及重新认定的高新技术企业给予奖励与培育支持。",
+      "conditions": "拥有核心知识产权；研发人员及研发费用占比符合认定条件。",
+      "industries": "电子信息,生物制造,新能源材料,智能传感与物联网,低空经济"
+    },
+    {
+      "title": "东湖高新区大学生创业场地补贴",
+      "level": "区级",
+      "category": "场地补贴",
+      "deadline": "@day:15:9",
+      "maxAmount": 60000,
+      "summary": "降低青年创业团队场地成本，支持入驻经认定的孵化载体。",
+      "conditions": "核心成员符合青年创业条件；企业实际入驻并正常经营。",
+      "industries": "全行业"
+    },
+    {
+      "title": "科技成果转化中试平台建设专项",
+      "level": "省级",
+      "category": "成果转化",
+      "deadline": "@day:60:9",
+      "maxAmount": 1000000,
+      "summary": "支持高校、企业及专业机构共建中试验证平台，推动成果工程化。",
+      "conditions": "具有明确成果来源、中试场地及专业团队；提供产业化合作证明。",
+      "industries": "生物制造,新能源材料,智能传感与物联网"
+    },
+    {
+      "title": "东湖高新区科技保险保费补贴",
+      "level": "区级",
+      "category": "科技金融",
+      "deadline": "@day:35:9",
+      "maxAmount": 100000,
+      "summary": "支持科技企业投保研发中断、产品责任和知识产权保险，按保费给予补贴。",
+      "conditions": "企业实际投保并支付保费；保险产品符合科技保险目录；提供保单与发票。",
+      "industries": "全行业"
+    },
+    {
+      "title": "武汉市中小企业数字化转型专项",
+      "level": "市级",
+      "category": "数字化改造",
+      "deadline": "@day:50:9",
+      "maxAmount": 500000,
+      "summary": "支持中小企业开展研发、生产和管理环节数字化改造及评测。",
+      "conditions": "具有明确改造合同、验收指标和数字化评测报告；项目未重复享受财政支持。",
+      "industries": "智能传感与物联网,生物制造,低空经济,智慧医疗"
+    },
+    {
+      "title": "高校成果概念验证项目资助",
+      "level": "园区级",
+      "category": "概念验证",
+      "deadline": "@day:70:9",
+      "maxAmount": 200000,
+      "summary": "支持高校团队围绕可转化成果开展原理验证、样机迭代和场景测试。",
+      "conditions": "成果权属清晰；具有明确企业应用场景和概念验证预算。",
+      "industries": "全行业"
+    }
+  ],
+  "policyApplications": [
+    {
+      "policyId": 1,
+      "enterpriseId": 1,
+      "amount": 180000,
+      "materials": "研发辅助账、审计报告、入库证明",
+      "status": "复审中",
+      "result": "初审通过，进入区级复审"
+    },
+    {
+      "policyId": 2,
+      "enterpriseId": 2,
+      "amount": 200000,
+      "materials": "高企证书、知识产权清单、纳税证明",
+      "status": "已通过",
+      "result": "公示无异议，奖励拨付中"
+    },
+    {
+      "policyId": 3,
+      "enterpriseId": 4,
+      "amount": 30000,
+      "materials": "租赁合同、学历证明、经营流水",
+      "status": "已通过",
+      "result": "审核通过"
+    },
+    {
+      "policyId": 5,
+      "enterpriseId": 1,
+      "amount": 60000,
+      "materials": "产品责任险保单、保费发票、支付凭证",
+      "status": "待初审"
+    },
+    {
+      "policyId": 6,
+      "enterpriseId": 5,
+      "amount": 260000,
+      "materials": "数字化改造合同、评测指标、验收计划",
+      "status": "复审中",
+      "result": "初审通过，等待数字化评测复核"
+    },
+    {
+      "policyId": 1,
+      "enterpriseId": 6,
+      "amount": 120000,
+      "materials": "研发辅助账、审计报告、科技型中小企业入库证明",
+      "status": "待初审"
+    }
+  ],
+  "techDemands": [
+    {
+      "enterpriseId": 1,
+      "title": "柔性压力传感器批量一致性提升",
+      "field": "智能传感",
+      "description": "现有柔性压力传感器在小批量转量产时灵敏度离散偏大，需要优化印刷工艺与在线标定方案，目标批次一致性达到95%以上。",
+      "budget": 450000,
+      "deadline": "@day:75:9",
+      "tags": "柔性传感,印刷电子,工艺优化,在线标定",
+      "status": "对接中"
+    },
+    {
+      "enterpriseId": 2,
+      "title": "生物基材料低温成型工艺开发",
+      "field": "生物制造",
+      "description": "寻求降低生物基复合材料成型温度的工艺方案，保持拉伸强度并降低能耗，需完成实验室验证和中试评估。",
+      "budget": 600000,
+      "deadline": "@day:90:9",
+      "tags": "生物基材料,低温成型,中试验证",
+      "status": "征集中"
+    },
+    {
+      "enterpriseId": 3,
+      "title": "复杂城区无人机视觉定位算法",
+      "field": "低空经济",
+      "description": "针对GNSS弱信号环境，开发视觉惯导融合定位与动态障碍物识别算法，要求适配边缘计算平台。",
+      "budget": 900000,
+      "deadline": "@day:120:9",
+      "tags": "视觉定位,多传感器融合,边缘计算,无人机",
+      "status": "征集中"
+    },
+    {
+      "enterpriseId": 1,
+      "title": "传感器封装材料耐湿热老化评估",
+      "field": "智能传感",
+      "description": "需要建立85℃/85%RH条件下的封装老化评价方法，明确灵敏度漂移与失效机理。",
+      "budget": 180000,
+      "deadline": "@day:65:9",
+      "tags": "封装材料,湿热老化,可靠性,失效分析",
+      "status": "征集中"
+    },
+    {
+      "enterpriseId": 5,
+      "title": "多模态医学影像边缘端隐私计算",
+      "field": "智慧医疗",
+      "description": "在院区内边缘节点完成影像特征提取与联合建模，原始数据不出域，需兼顾推理效率。",
+      "budget": 550000,
+      "deadline": "@day:100:9",
+      "tags": "医学影像,隐私计算,边缘推理,联邦学习",
+      "status": "对接中"
+    },
+    {
+      "enterpriseId": 6,
+      "title": "园区碳排放数据质量自动诊断",
+      "field": "双碳与遥感",
+      "description": "针对能耗、遥感和企业填报数据建立异常识别、缺失修复与质量评分模型。",
+      "budget": 320000,
+      "deadline": "@day:85:9",
+      "tags": "碳排放,数据治理,异常检测,遥感反演",
+      "status": "征集中"
+    }
+  ],
+  "achievements": [
+    {
+      "teamName": "武汉大学电子信息学院智能传感团队",
+      "title": "高灵敏柔性压阻传感器及阵列化制备技术",
+      "field": "智能传感",
+      "maturity": "中试熟化",
+      "cooperation": "合作开发 / 许可",
+      "summary": "面向机器人电子皮肤与可穿戴设备，提供高灵敏、低漂移柔性传感阵列及可放大制备工艺。",
+      "technicalIndicators": "灵敏度≥12.5 kPa⁻¹；响应时间<25ms；循环稳定性>10000次",
+      "ipStatus": "已授权发明专利4件，权属清晰",
+      "score": 91,
+      "views": 186
+    },
+    {
+      "teamName": "武汉大学动力与机械学院热管理团队",
+      "title": "新能源汽车电池浸没式热管理关键技术",
+      "field": "新能源与热管理",
+      "maturity": "实验室验证",
+      "cooperation": "合作开发 / 转让",
+      "summary": "通过低介电冷却介质与流道协同设计提升电池包均温能力，适用于高倍率充放电场景。",
+      "technicalIndicators": "最大温差≤3.2℃；热阻降低28%；适配快充倍率4C",
+      "ipStatus": "发明专利2件实审，1件软件著作权",
+      "score": 88,
+      "views": 243
+    },
+    {
+      "teamName": "武汉大学计算机学院视觉计算团队",
+      "title": "GNSS拒止环境下多源融合定位系统",
+      "field": "低空经济",
+      "maturity": "样机样品",
+      "cooperation": "合作开发",
+      "summary": "融合视觉、惯导与语义地图，实现复杂城区环境下无人机连续鲁棒定位。",
+      "technicalIndicators": "定位误差<0.35m；边缘端处理帧率≥30fps；支持动态场景",
+      "ipStatus": "已授权发明专利3件",
+      "score": 93,
+      "views": 205
+    },
+    {
+      "teamName": "武汉大学化学与分子科学学院绿色材料团队",
+      "title": "生物基复合材料低温快速成型技术",
+      "field": "生物制造",
+      "maturity": "中试熟化",
+      "cooperation": "许可 / 作价入股",
+      "summary": "以可控界面改性降低生物基复合材料加工温度，实现低能耗、短周期成型。",
+      "technicalIndicators": "成型温度降低35℃；周期缩短22%；拉伸强度保持率≥96%",
+      "ipStatus": "专利池6件，已完成FTO初筛",
+      "score": 86,
+      "views": 142
+    },
+    {
+      "teamName": "武汉大学遥感信息工程学院时空智能团队",
+      "title": "园区碳排遥感反演与智能诊断平台",
+      "field": "双碳与遥感",
+      "maturity": "产品化",
+      "cooperation": "许可 / 技术服务",
+      "summary": "融合多源遥感和能耗数据，为园区提供碳排反演、异常识别和减排路径模拟。",
+      "technicalIndicators": "空间分辨率10m；反演误差<8%；支持园区级月度更新",
+      "ipStatus": "软件著作权5件",
+      "score": 84,
+      "views": 98
+    },
+    {
+      "ownerUserId": null,
+      "teamName": "武汉大学电子信息学院智能感知联合团队",
+      "title": "柔性传感器在线标定与一致性筛查系统",
+      "field": "智能传感",
+      "maturity": "样机样品",
+      "cooperation": "合作开发 / 技术服务",
+      "summary": "面向柔性传感阵列批量生产，提供自动标定、漂移补偿与一致性分级算法及装备接口。",
+      "technicalIndicators": "单批次标定效率提升60%；一致性筛查准确率≥97%；支持MES数据回传",
+      "ipStatus": "发明专利2件实审，软件著作权2件",
+      "status": "可转化",
+      "score": 92,
+      "views": 76
+    },
+    {
+      "ownerUserId": null,
+      "teamName": "武汉大学电子信息学院智能感知联合团队",
+      "title": "传感封装失效机理多物理场分析平台",
+      "field": "智能传感",
+      "maturity": "实验室验证",
+      "cooperation": "合作开发",
+      "summary": "耦合热、湿、力多场数据，定位柔性传感封装漂移与失效原因，辅助材料和工艺选型。",
+      "technicalIndicators": "支持4类环境应力；漂移预测误差<9%；失效位置分辨率0.2mm",
+      "ipStatus": "发明专利1件实审",
+      "status": "待审核",
+      "score": 82,
+      "views": 18
+    },
+    {
+      "ownerUserId": null,
+      "teamName": "武汉大学电子信息学院智能感知联合团队",
+      "title": "低功耗无线传感网络边缘协同固件",
+      "field": "智能传感",
+      "maturity": "产品化",
+      "cooperation": "许可 / 技术服务",
+      "summary": "面向园区与工业现场提供低功耗组网、边缘特征提取和远程固件升级能力。",
+      "technicalIndicators": "休眠功耗<8μA；支持256节点；丢包率<0.5%",
+      "ipStatus": "软件著作权3件，权属清晰",
+      "status": "可转化",
+      "score": 87,
+      "views": 54
+    },
+    {
+      "teamName": "武汉大学医学研究院医学智能团队",
+      "title": "多模态医学影像隐私联合建模系统",
+      "field": "智慧医疗",
+      "maturity": "样机样品",
+      "cooperation": "合作开发",
+      "summary": "在原始影像不出院区的条件下完成多中心模型训练与可信推理。",
+      "technicalIndicators": "支持3种影像模态；边缘端推理延迟<120ms；全流程审计",
+      "ipStatus": "发明专利2件实审，软件著作权2件",
+      "status": "可转化",
+      "score": 90,
+      "views": 88
+    }
+  ],
+  "cooperations": [
+    {
+      "achievementId": 1,
+      "demandId": 1,
+      "enterpriseId": 1,
+      "managerName": "技术经理人·林岚",
+      "message": "希望联合开展批量一致性工艺验证，并探讨独占许可。",
+      "status": "中试验证",
+      "amount": 1200000,
+      "nextAction": "11月完成第二批1000片工艺验证",
+      "milestones": [
+        {
+          "name": "合作立项",
+          "done": true
+        },
+        {
+          "name": "合同签订",
+          "done": true
+        },
+        {
+          "name": "中试验证",
+          "done": false
+        },
+        {
+          "name": "产品开发",
+          "done": false
+        },
+        {
+          "name": "产业化",
+          "done": false
+        }
+      ]
+    },
+    {
+      "achievementId": 3,
+      "demandId": 3,
+      "enterpriseId": 3,
+      "managerName": "待指派",
+      "message": "计划基于既有飞控平台开展算法适配和联合测试。",
+      "status": "待撮合",
+      "amount": 0,
+      "nextAction": "等待园区指派技术经理人",
+      "milestones": [
+        {
+          "name": "合作立项",
+          "done": true
+        },
+        {
+          "name": "合同签订",
+          "done": false
+        },
+        {
+          "name": "中试验证",
+          "done": false
+        },
+        {
+          "name": "产品开发",
+          "done": false
+        },
+        {
+          "name": "产业化",
+          "done": false
+        }
+      ]
+    },
+    {
+      "achievementId": 6,
+      "demandId": 4,
+      "enterpriseId": 1,
+      "managerName": "技术经理人·林岚",
+      "message": "希望将在线标定系统接入现有中试产线，先开展500片样本验证。",
+      "status": "洽谈中",
+      "amount": 180000,
+      "nextAction": "双方确认样本批次、接口清单和验证指标",
+      "milestones": [
+        {
+          "name": "合作立项",
+          "done": true
+        },
+        {
+          "name": "合同签订",
+          "done": false
+        },
+        {
+          "name": "中试验证",
+          "done": false
+        },
+        {
+          "name": "产品开发",
+          "done": false
+        },
+        {
+          "name": "产业化",
+          "done": false
+        }
+      ]
+    },
+    {
+      "achievementId": 8,
+      "demandId": 1,
+      "enterpriseId": 1,
+      "managerName": "技术经理人·林岚",
+      "message": "评估边缘协同固件与现有采集终端的适配许可。",
+      "status": "合同签订",
+      "amount": 260000,
+      "nextAction": "完成许可范围确认和首期部署验收",
+      "milestones": [
+        {
+          "name": "合作立项",
+          "done": true
+        },
+        {
+          "name": "合同签订",
+          "done": true
+        },
+        {
+          "name": "中试验证",
+          "done": false
+        },
+        {
+          "name": "产品开发",
+          "done": false
+        },
+        {
+          "name": "产业化",
+          "done": false
+        }
+      ]
+    },
+    {
+      "achievementId": 5,
+      "demandId": 6,
+      "enterpriseId": 6,
+      "managerName": "技术经理人·林岚",
+      "message": "联合开展园区碳排数据质量诊断模型验证。",
+      "status": "中试验证",
+      "amount": 320000,
+      "nextAction": "完成三期历史数据回测与误差复核",
+      "milestones": [
+        {
+          "name": "合作立项",
+          "done": true
+        },
+        {
+          "name": "合同签订",
+          "done": true
+        },
+        {
+          "name": "中试验证",
+          "done": false
+        },
+        {
+          "name": "产品开发",
+          "done": false
+        },
+        {
+          "name": "产业化",
+          "done": false
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "title": "智能传感与机器人成果专场对接会",
+      "type": "技术对接会",
+      "location": "珈创三号楼一层路演厅",
+      "startsAt": "@day:5:14",
+      "capacity": 80,
+      "registeredCount": 46,
+      "summary": "6项高校成果集中发布，设置企业需求闭门洽谈与中试平台参观。"
+    },
+    {
+      "title": "2026秋季科技企业融资路演",
+      "type": "融资路演",
+      "location": "武汉大学产学研园区报告厅",
+      "startsAt": "@day:12:9",
+      "capacity": 120,
+      "registeredCount": 92,
+      "summary": "面向种子轮至A轮科技企业，邀请产业资本、银行与科技保险机构的联合评审。"
+    },
+    {
+      "title": "高企认定与研发费用归集实务宣讲",
+      "type": "政策宣讲",
+      "location": "线上直播 + 二号楼101会议室",
+      "startsAt": "@day:2:10",
+      "capacity": 60,
+      "registeredCount": 31,
+      "summary": "拆解认定口径、研发辅助账常见问题与申报时间规划。"
+    },
+    {
+      "title": "智慧医疗隐私计算场景闭门会",
+      "type": "技术对接会",
+      "location": "珈创二号楼102会议室",
+      "startsAt": "@day:8:14",
+      "capacity": 40,
+      "registeredCount": 18,
+      "summary": "围绕医学影像不出域建模，组织医院、科研团队与企业开展场景和合规联合评估。"
+    },
+    {
+      "title": "中试交付物与可靠性报告工作坊",
+      "type": "创业辅导",
+      "location": "珈创三号楼一层路演厅",
+      "startsAt": "@day:16:10",
+      "capacity": 60,
+      "registeredCount": 25,
+      "summary": "讲解中试检测矩阵、原始记录、报告可溯源要求和企业验收要点。"
+    }
+  ],
+  "registrations": [
+    {
+      "activityId": 1,
+      "enterpriseId": 1,
+      "status": "已报名"
+    },
+    {
+      "activityId": 4,
+      "enterpriseId": 1,
+      "status": "已报名"
+    },
+    {
+      "activityId": 5,
+      "enterpriseId": 1,
+      "status": "已签到"
+    }
+  ],
+  "bookings": [
+    {
+      "enterpriseId": 1,
+      "spaceId": 6,
+      "purpose": "融资数据室准备会",
+      "startAt": "@day:1:14",
+      "endAt": "@day:1:16"
+    },
+    {
+      "enterpriseId": 1,
+      "spaceId": 7,
+      "purpose": "中试检测方案评审",
+      "startAt": "@day:3:10",
+      "endAt": "@day:3:12"
+    },
+    {
+      "enterpriseId": 1,
+      "spaceId": 6,
+      "purpose": "投资方内部沟通会",
+      "startAt": "@day:-3:9",
+      "endAt": "@day:-3:11",
+      "status": "已取消"
+    }
+  ],
+  "bills": [
+    {
+      "enterpriseId": 1,
+      "title": "2026年11月办公室租金",
+      "category": "租金",
+      "amount": 7200,
+      "dueDate": "@day:8:9",
+      "status": "待支付"
+    },
+    {
+      "enterpriseId": 1,
+      "title": "2026年10月物业费",
+      "category": "物业费",
+      "amount": 1440,
+      "dueDate": "@day:-2:9",
+      "status": "待核销",
+      "paymentReference": "CORP20261023001"
+    },
+    {
+      "enterpriseId": 1,
+      "title": "融资路演加速营服务费",
+      "category": "服务费",
+      "amount": 8800,
+      "dueDate": "@day:4:9",
+      "status": "已支付",
+      "paymentReference": "CORP20261018008",
+      "invoiceStatus": "已开票",
+      "paidAt": "@day:-5:9"
+    },
+    {
+      "enterpriseId": 2,
+      "title": "2026年11月共享工位租金",
+      "category": "租金",
+      "amount": 6400,
+      "dueDate": "@day:8:9",
+      "status": "待支付"
+    },
+    {
+      "enterpriseId": 1,
+      "title": "中试检测预付款",
+      "category": "服务费",
+      "amount": 3600,
+      "dueDate": "@day:6:9",
+      "status": "待支付"
+    },
+    {
+      "enterpriseId": 1,
+      "title": "样机结构优化阶段款",
+      "category": "服务费",
+      "amount": 4800,
+      "dueDate": "@day:3:9",
+      "status": "待核销",
+      "paymentReference": "CORP20261102016"
+    },
+    {
+      "enterpriseId": 1,
+      "title": "2026年9月物业费",
+      "category": "物业费",
+      "amount": 1440,
+      "dueDate": "@day:-35:9",
+      "status": "已支付",
+      "paymentReference": "CORP20260928006",
+      "invoiceStatus": "开票中",
+      "paidAt": "@day:-30:9"
+    },
+    {
+      "enterpriseId": 5,
+      "title": "2026年11月空间物业费",
+      "category": "物业费",
+      "amount": 1080,
+      "dueDate": "@day:7:9",
+      "status": "待支付"
+    }
+  ],
+  "resources": [
+    {
+      "title": "高新技术企业认定申报材料清单（2026版）",
+      "category": "申报模板",
+      "stage": "成长期",
+      "scope": "公开",
+      "content": "一、企业营业执照与近三年审计报告\n二、知识产权证书及与主营产品关联说明\n三、研发项目立项、过程及验收材料\n四、研发人员花名册与费用辅助账\n五、高新技术产品（服务）收入证明材料\n\n提示：正式申报前请由园区政策经理复核当年度通知。",
+      "downloads": 328
+    },
+    {
+      "title": "技术合作开发合同参考范本",
+      "category": "合同范本",
+      "stage": "全阶段",
+      "scope": "入驻企业",
+      "content": "技术合作开发合同参考条款：\n1. 合作目标与技术指标\n2. 双方任务分工与交付节点\n3. 经费预算与支付方式\n4. 背景知识产权及新成果权属\n5. 保密义务与发表审查\n6. 验收、违约责任与争议解决\n\n本范本仅供内部参考，签署前请完成法务审查。",
+      "downloads": 156
+    },
+    {
+      "title": "技术需求描述与揭榜指南",
+      "category": "产学研指南",
+      "stage": "全阶段",
+      "scope": "公开",
+      "content": "建议从现状痛点、关键指标、验证环境、预算范围、期望周期和合作方式六方面描述技术需求。避免仅使用“国际领先”等不可验证表述。",
+      "downloads": 94
+    },
+    {
+      "title": "服务订单报价与验收要点",
+      "category": "服务指南",
+      "stage": "全阶段",
+      "scope": "公开",
+      "content": "报价应明确服务范围、金额、交付周期和修订次数；验收应核对交付清单、原始记录与约定指标。若不符合约定，企业可提出整改并保留时间线。",
+      "downloads": 45
+    },
+    {
+      "title": "中试可靠性检测矩阵模板",
+      "category": "中试模板",
+      "stage": "成长期",
+      "scope": "入驻企业",
+      "content": "检测矩阵建议包含样品批次、环境应力、测试时长、测量指标、判定阈值、原始数据位置和异常复测要求。",
+      "downloads": 67
+    },
+    {
+      "title": "科研团队成果转化资料清单",
+      "category": "成果转化",
+      "stage": "全阶段",
+      "scope": "公开",
+      "content": "建议准备成果摘要、技术指标、权属证明、成熟度说明、验证记录、应用场景和拟合作方式。涉及专利风险时需人工开展专项复核。",
+      "downloads": 82
+    },
+    {
+      "title": "服务商交付与沟通规范",
+      "category": "服务规范",
+      "stage": "全阶段",
+      "scope": "管理员",
+      "content": "服务商应在平台内提交报价、方案和节点材料，及时响应企业留言；整改后重新交付必须保留原整改意见和新交付说明。",
+      "downloads": 21
+    }
+  ],
+  "systemConfigs": [
+    {
+      "configKey": "incubation.stage.threshold",
+      "configValue": "80",
+      "description": "阶段评估直接通过分数线"
+    },
+    {
+      "configKey": "policy.review.amountThreshold",
+      "configValue": "500000",
+      "description": "增加财务复核的申报金额阈值（元）"
+    },
+    {
+      "configKey": "service.order.slaHours",
+      "configValue": "24",
+      "description": "服务订单首次响应时限（小时）"
+    },
+    {
+      "configKey": "portal.summary.cacheSeconds",
+      "configValue": "30",
+      "description": "门户聚合数据缓存时间（秒）"
+    }
+  ],
+  "notifications": [
+    {
+      "targetRole": "park",
+      "title": "今日待办已汇总",
+      "content": "2项入驻审批、1项服务派单、1笔转账核销待处理",
+      "link": "/workspace"
+    },
+    {
+      "targetRole": "enterprise",
+      "enterpriseId": 1,
+      "title": "融资加速营待验收",
+      "content": "服务已交付，请在线验收并评价",
+      "link": "/workspace/orders"
+    },
+    {
+      "targetRole": "university",
+      "title": "新的合作意向",
+      "content": "星遥低空希望对接多源融合定位系统",
+      "link": "/workspace/projects"
+    },
+    {
+      "targetRole": "enterprise",
+      "enterpriseId": 1,
+      "title": "2项服务订单需要关注",
+      "content": "可靠性检测报价待确认；样机结构优化正在整改",
+      "link": "/workspace/orders"
+    },
+    {
+      "targetRole": "provider",
+      "title": "服务交付待办",
+      "content": "可靠性检测待企业确认，另有订单等待重新交付",
+      "link": "/workspace/orders"
+    },
+    {
+      "targetRole": "university",
+      "title": "成果合作进入洽谈",
+      "content": "在线标定系统等待双方确认样本批次和验证指标",
+      "link": "/workspace/projects"
+    },
+    {
+      "targetRole": "system",
+      "title": "角色数据范围已更新",
+      "content": "服务商与科研团队按组织和成果归属查看业务数据",
+      "link": "/workspace/admin"
+    }
+  ],
+  "orderMessages": [
+    {
+      "orderId": 5,
+      "senderUserId": null,
+      "senderRole": "provider",
+      "content": "检测方案已按三类使用环境拆分，报价包含一次结果解读会。",
+      "createdAt": "@day:-1:9"
+    },
+    {
+      "orderId": 6,
+      "senderUserId": null,
+      "senderRole": "enterprise",
+      "content": "工程图结构基本符合预期，请重点补充防水和批量装配验证。",
+      "createdAt": "@day:-2:9"
+    },
+    {
+      "orderId": 6,
+      "senderUserId": null,
+      "senderRole": "provider",
+      "content": "已记录整改项，将在重新交付时附上测试记录和公差汇总表。",
+      "createdAt": "@day:-1:9"
+    },
+    {
+      "orderId": 9,
+      "senderUserId": null,
+      "senderRole": "provider",
+      "content": "振动测试原始数据已归档，电磁兼容复测预计两天后完成。",
+      "createdAt": "@day:-1:9"
+    }
+  ],
+  "orderEvents": [
+    {
+      "orderId": 1,
+      "title": "企业提交服务需求",
+      "description": "计划融资1500万元，希望对接智能传感器产业资本。"
+    },
+    {
+      "orderId": 1,
+      "title": "订单状态更新",
+      "description": "待验收"
+    },
+    {
+      "orderId": 2,
+      "title": "企业提交服务需求",
+      "description": "围绕合成生物制造工艺进行专利布局和侵权风险排查。"
+    },
+    {
+      "orderId": 2,
+      "title": "订单状态更新",
+      "description": "服务中"
+    },
+    {
+      "orderId": 3,
+      "title": "企业提交服务需求",
+      "description": "寻求低空巡检场景方与整机厂合作。"
+    },
+    {
+      "orderId": 3,
+      "title": "订单状态更新",
+      "description": "待接单"
+    },
+    {
+      "orderId": 4,
+      "title": "企业提交服务需求",
+      "description": "一人公司月度记账及季度申报。"
+    },
+    {
+      "orderId": 4,
+      "title": "订单状态更新",
+      "description": "已完成"
+    },
+    {
+      "orderId": 5,
+      "title": "企业提交服务需求",
+      "description": "柔性传感阵列进入中试前，需要完成高低温循环与寿命验证。"
+    },
+    {
+      "orderId": 5,
+      "title": "订单状态更新",
+      "description": "待确认"
+    },
+    {
+      "orderId": 6,
+      "title": "企业提交服务需求",
+      "description": "希望优化手持传感终端外壳结构并降低小批量生产成本。"
+    },
+    {
+      "orderId": 6,
+      "title": "订单状态更新",
+      "description": "整改中"
+    },
+    {
+      "orderId": 7,
+      "title": "企业提交服务需求",
+      "description": "补充产业投资方关注的量产一致性与单位经济模型材料。"
+    },
+    {
+      "orderId": 7,
+      "title": "订单状态更新",
+      "description": "待派单"
+    },
+    {
+      "orderId": 8,
+      "title": "企业提交服务需求",
+      "description": "以两项生物制造核心专利申请质押融资，期望额度300万元。"
+    },
+    {
+      "orderId": 8,
+      "title": "订单状态更新",
+      "description": "待报价"
+    },
+    {
+      "orderId": 9,
+      "title": "企业提交服务需求",
+      "description": "无人机视觉模组需要进行振动、电磁兼容和高低温测试。"
+    },
+    {
+      "orderId": 9,
+      "title": "订单状态更新",
+      "description": "服务中"
+    },
+    {
+      "orderId": 10,
+      "title": "企业提交服务需求",
+      "description": "以外观专利和软件著作权评估首笔信用融资可行性。"
+    },
+    {
+      "orderId": 10,
+      "title": "订单状态更新",
+      "description": "已完成"
+    },
+    {
+      "orderId": 11,
+      "title": "企业提交服务需求",
+      "description": "审查医疗数据合作协议和联合开发知识产权条款。"
+    },
+    {
+      "orderId": 11,
+      "title": "订单状态更新",
+      "description": "待派单"
+    },
+    {
+      "orderId": 12,
+      "title": "企业提交服务需求",
+      "description": "梳理园区碳排数据采集、授权和跨主体共享合规风险。"
+    },
+    {
+      "orderId": 12,
+      "title": "订单状态更新",
+      "description": "待报价"
+    }
+  ]
+}
