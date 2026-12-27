@@ -1,10 +1,13 @@
-import { createRouter, createWebHistory } from 'vue-router';
+import { createRouter, createWebHistory, createWebHashHistory } from 'vue-router';
 import Portal from './Portal.vue';
 import Login from './Login.vue';
 import Workspace from './Workspace.vue';
 
+const history =
+  import.meta.env.VITE_DEMO === '1' ? createWebHashHistory() : createWebHistory();
+
 export default createRouter({
-  history: createWebHistory(),
+  history,
   routes: [
     { path: '/', component: Portal },
     { path: '/login', component: Login },
